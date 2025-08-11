@@ -1,0 +1,1 @@
+This report investigates the global response to the COVID-19 pandemic, analyzing how different policies affected health outcomes. Leveraging the Oxford COVID-19 Government Response Tracker (OxCGRT) dataset, we've distilled complex data into clear visualizations that illustrate the effectiveness of various strategies employed by governments around the world.
